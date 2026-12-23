@@ -17,3 +17,4 @@ def pattern():
         print(chr(65 + i), end = " ")
         
 pattern()
+# 65 = A 97 = a, 90 = Z 122 = z
