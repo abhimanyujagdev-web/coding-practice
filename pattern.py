@@ -1,4 +1,4 @@
-def dimond():
+def diamond():
     number = int(input("choose a number(it can only be a whole number) "))
 
     for k in range(1, number - 1):
@@ -21,7 +21,7 @@ def dimond():
         print(" ")
 
 
-dimond()
+diamond()
 
 def equi_triangle():
     number = int(input("choose a number(it can only be a whole number) "))
